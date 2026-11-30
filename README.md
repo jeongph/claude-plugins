@@ -29,6 +29,7 @@
 | 플러그인 | 설명 | 카테고리 |
 |----------|------|----------|
 | [agentic-devflow](https://github.com/jeongph/agentic-devflow) | GitHub 이슈를 바탕으로 구현, 리뷰, PR 생성을 진행합니다. 중단된 작업도 이어서 진행할 수 있습니다. | productivity |
+| [backend-lens](https://github.com/jeongph/backend-lens) | Spring 백엔드 변경을 트랜잭션, 쿼리, 마이그레이션, API 호환, 책임 분리, 변경 대응 관점의 에이전트로 나눠 리뷰합니다. | productivity |
 | [claude-intent](https://github.com/jeongph/claude-intent) | 코드를 왜 이렇게 작성했는지, 어떤 대안을 검토했는지 기록하고 나중에 찾아볼 수 있습니다. | productivity |
 | [claude-mbti](https://github.com/jeongph/claude-mbti) | Claude의 말투와 행동 성향을 16가지 MBTI 유형 중 하나로 설정합니다. | fun |
 | [claude-telemetry](https://github.com/jeongph/claude-telemetry) | 남은 컨텍스트와 사용 한도, 추론 수준, Git 상태, 토큰 수를 터미널 하단에 표시합니다. | productivity |

@@ -29,6 +29,7 @@ Click a plugin name to open its repository. Installation, usage, and full docume
 | Plugin | Description | Category |
 |--------|-------------|----------|
 | [agentic-devflow](https://github.com/jeongph/agentic-devflow) | Works from a GitHub issue through implementation, review, and PR creation. Can resume interrupted work. | productivity |
+| [backend-lens](https://github.com/jeongph/backend-lens) | Reviews Spring backend changes with separate agents for transactions, queries, migrations, API compatibility, separation of responsibilities, and resilience to change. Korean documentation. | productivity |
 | [claude-intent](https://github.com/jeongph/claude-intent) | Records why code was written a certain way and which alternatives were considered, so you can look them up later. | productivity |
 | [claude-mbti](https://github.com/jeongph/claude-mbti) | Sets Claude’s tone and behavior to one of 16 MBTI types. | fun |
 | [claude-telemetry](https://github.com/jeongph/claude-telemetry) | Shows remaining context and usage limits, effort level, Git status, and token counts at the bottom of the terminal. | productivity |

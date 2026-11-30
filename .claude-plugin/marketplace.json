@@ -97,6 +97,15 @@
         "url": "https://github.com/jeongph/agentic-devflow.git",
         "sha": "0d493d6262f7d746096475ec832a36de91b21e81"
       }
+    },
+    {
+      "name": "backend-lens",
+      "description": "Spring 백엔드 변경을 트랜잭션, 쿼리, 마이그레이션, API 호환, 책임 분리, 변경 대응 관점의 에이전트로 나눠 리뷰합니다.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/jeongph/backend-lens.git",
+        "sha": "e2cf6d20a173bf7c90b236f010b956b57fbddaef"
+      }
     }
   ]
 }
