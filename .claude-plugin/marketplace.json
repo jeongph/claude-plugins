@@ -14,7 +14,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/jeongph/why-is-my-claude-dumb.git",
-        "sha": "cca3453c7236f3f50d980c593e564cae7df7b22d"
+        "sha": "25de487dd3fec6a6a1b7ea9e8160d09783535975"
       }
     },
     {
@@ -23,7 +23,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/jeongph/claude-telemetry.git",
-        "sha": "8aa2c9b5cd9ef6391aec02abb871187f1b4c4445"
+        "sha": "a26a88a37b98108467d690ea3d3023d130146b1a"
       }
     },
     {
@@ -32,7 +32,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/jeongph/pdf-scan-audit.git",
-        "sha": "409908965afa9a51cd84c9fc10f4f9b23256e784"
+        "sha": "0f090de7911d99134fc3c00aab4706a33d699be8"
       }
     },
     {
@@ -41,7 +41,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/jeongph/pdf-toolkit.git",
-        "sha": "7ae1f90a77c54f76515185b2a2d4ee2fed31448e"
+        "sha": "86197fae099325cd7f55d8d459465cc2a0c93cee"
       }
     },
     {
@@ -59,7 +59,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/jeongph/claude-wiki.git",
-        "sha": "32aec2546b86b05077f76d72a7dc863f58313da8"
+        "sha": "b615aaa73ae762e9f158915f88710990e7e35c86"
       }
     },
     {
@@ -68,7 +68,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/jeongph/claude-mbti.git",
-        "sha": "bdde03f156322fd6a268e1d66e2cf48d47126757"
+        "sha": "26ea35c7459bfa5eefdfe891c8614a9f76df7a28"
       }
     },
     {
@@ -86,7 +86,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/jeongph/claude-tidy.git",
-        "sha": "bb562e1d55baf8ac2b8db5eddf321b36baa666aa"
+        "sha": "2772a236521b2d22bf80cb34cded2315be37fd98"
       }
     },
     {
@@ -95,7 +95,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/jeongph/agentic-devflow.git",
-        "sha": "0d493d6262f7d746096475ec832a36de91b21e81"
+        "sha": "5137e91ceaefbe902f25e43e0059497028e7b380"
       }
     },
     {
@@ -104,7 +104,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/jeongph/backend-lens.git",
-        "sha": "e2cf6d20a173bf7c90b236f010b956b57fbddaef"
+        "sha": "32f1925addbb393ee58155a56979c310cdc635d1"
       }
     }
   ]
